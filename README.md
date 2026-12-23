@@ -1,8 +1,4 @@
 <p align="center">
-  <img src="./assets/github-header.svg" width="100%" alt="SHREEYA"/>
-</p>
-
-<p align="center">
   <img src="./assets/robotics.svg" width="85%" alt="Robotics and Drone Animation"/>
 </p>
 
