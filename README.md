@@ -1,3 +1,21 @@
+<!-- ======================== HERO ======================== -->
+
+<p align="center">
+  <img src="./assets/github-header.svg" width="100%" alt="SHREEYA - Robotics & Embedded Systems"/>
+</p>
+
+<p align="center">
+  <img src="./assets/typing.svg" width="80%" alt="Robotics | Embedded Systems | Autonomous Machines"/>
+</p>
+
+<p align="center">
+  <a href="https://github.com/sorashree">
+    <img src="https://img.shields.io/badge/GitHub-SHREEYA-161b22?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+  <img src="https://img.shields.io/badge/Focus-Autonomous%20Systems-00C896?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Domain-Robotics%20%26%20Embedded-00B8D9?style=flat-square"/>
+</p>
+
 # Hi, I'm Shreeya Mukherjee 👋
 
 ### B.Tech ECE Student | Embedded Systems | Robotics & Computer Vision
